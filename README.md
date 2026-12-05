@@ -4,7 +4,7 @@
 
 <p align="center"><img id="banner" src="https://github.com/apoleon33/apoleon33/blob/main/assets/About%20me.png?raw=true" alt="Banner" height="450"/></p>
 <p align="center">
-I'm a 21 years old guy from France, currently studying Robotics @ Junia ISEN. I love mixing electronic with programming, as well as creating user interfaces with dart and Flutter.
+I'm a 22 years old guy from France, currently studying Robotics @ Junia ISEN. I love mixing electronic with programming, as well as creating user interfaces with dart and Flutter.
 </p>
 <p align="center">
   <a href="https://www.python.org/"><img src="https://github.com/apoleon33/apoleon33/blob/main/assets/icon-python(1).png?raw=true"></a>
@@ -22,7 +22,7 @@ I've been a Linux nerd for over 6 years now, and am currently daily-driving 🌼
 <br/>
 <p align="center"><img id="banner" src="https://github.com/apoleon33/apoleon33/blob/main/assets/currently%20working.png?raw=true" alt="Banner" height="450"/></p>
 <p align="center">
-With my teammate over at Junia, we are currently working on the 🤖<a href="https://github.com/project-quanser/projet-quanser">Project Quanser</a>, and I am personnaly working on 🎶<a href="https://github.com/apoleon33/orbit"> Orbit</a>.
+With my teammate over at Junia, we are currently working on the 🚴<a href="https://github.com/apoleon33/peps-trike-digital-twin">Peps Trike digital twin project</a>, and I am personnaly working on 🎶<a href="https://github.com/apoleon33/orbit"> Orbit</a>.
 </p>
 
 <p align="center"> 
